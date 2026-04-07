@@ -20,7 +20,7 @@ pip install -r requirements.txt
 ### 运行应用
 
 ```bash
-python lunch_app_web.py
+python lunch_app_web_azure.py
 ```
 
 然后在浏览器中访问 `http://127.0.0.1:5000/` 上传Excel文件并生成PPT。
